@@ -6,7 +6,7 @@
 
 [![CI](https://badgers.space/github/checks/Delnegend/differ/main?corner_radius=0&label=build)](https://github.com/Delnegend/differ/actions)
 [![Release](https://badgers.space/github/release/Delnegend/differ?corner_radius=0&color=ea7233)](https://github.com/Delnegend/differ/releases)
-[![License](https://badgers.space/badge/license/MIT%20%7C%20Apache-2.0/007ec6?corner_radius=0)](LICENSE-MIT)
+[![License](https://badgers.space/badge/license/MIT%20%7C%20Apache-2.0/007ec6?corner_radius=0)](LICENSE)
 
 </div>
 
@@ -43,4 +43,4 @@ Prefer building from source? `go build -o differ .` needs Go 1.24+ and nothing e
 
 ## License
 
-Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
+Dual-licensed under [MIT or Apache-2.0](LICENSE), at your option.
